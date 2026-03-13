@@ -1,0 +1,167 @@
+        .roboto-flex {
+            font-family: "Roboto Flex", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: inherit;
+            font-style: normal;
+            font-variation-settings: "slnt" 0, "wdth" 100, "GRAD" -140, "XOPQ" 96, "XTRA" 468, "YOPQ" 79, "YTAS" 750, "YTDE" -203, "YTFI" 738, "YTLC" 514, "YTUC" 712;
+        }
+        
+        @font-face {
+            font-family: ROBO;
+            src: url(../fonts/ROBO.ttf);
+        }
+        
+        body {
+            position: relative;
+        }
+        
+        section {
+            height: 100vh;
+            /* cada sección ocupa la pantalla */
+            padding: 50px;
+            scroll-margin-top: 20px;
+        }
+        
+        #inicio {
+            background-color: #f8d7da;
+            background-image: url(/assets/images/Green-01.jpg);
+        }
+        
+        #servicios {
+            background-color: #d1ecf1;
+        }
+        
+        #portafolio {
+            background-color: #d4edda;
+        }
+        
+        #contacto {
+            background-color: #fff3cd;
+        }
+        /* Sidebar izquierdo */
+        
+        #sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100vh;
+            /*width: 800px; */
+            z-index: 1;
+        }
+        
+        #sidebar .nav-link {
+            color: #adb5bd;
+            margin: 10px 0;
+        }
+        
+        #sidebar .nav-link.active {
+            color: #fff;
+            font-weight: bold;
+        }
+        /* Contenido con margen izquierdo para no taparse con sidebar */
+        
+        .content {
+            /*margin-left: 220px;*/
+        }
+        /************************/
+        
+        canvas {
+            display: block;
+            width: 100%;
+            height: 50%;
+            overflow: hidden;
+        }
+        
+        .canvas-container {
+            /*width: 800px;*/
+            height: 100%;
+            border: 1px solid black;
+            position: absolute;
+            z-index: 0;
+            left: 0px;
+        }
+        
+        div.container-fluid {
+            padding-right: 0px;
+        }
+        
+        .title-section {
+            margin-top: 15%;
+        }
+        
+        .red-color {
+            background-color: #d62626;
+            padding: 25px;
+        }
+        
+        .robo-text {
+            font-family: 'ROBO';
+        }
+        
+        section h1 {
+            font-size: 50pt;
+            border-bottom: 24px solid #014034bf;
+            line-height: 1;
+            position: relative;
+            top: 75px;
+            color: #1A1B20;
+            filter: opacity(0.9);
+        }
+        
+        .section-content canvas {
+            background-color: #26d67c85;
+            margin-bottom: 2%;
+            height: 444px;
+        }
+        
+        #sidebar .nav-link.inicio.active {
+            color: #1A1B20;
+            font-weight: bold;
+            background-color: #6CD992;
+        }
+        
+        #sidebar .nav-link.servicios.active {
+            color: #1A1B20;
+            font-weight: bold;
+            background-color: #5EBF88;
+        }
+        
+        #sidebar .nav-link.portafolio.active {
+            color: #fff;
+            font-weight: bold;
+            background-color: #025940;
+        }
+        
+        #sidebar .nav-link.contacto.active {
+            color: #fff;
+            font-weight: bold;
+            z-index: 1;
+        }
+        
+        .left-section {
+            margin-top: 10%;
+        }
+        
+        @media (max-width: 768px) {
+            .left-section {
+                margin-top: 15px;
+            }
+            .nav.nav-pills {
+                display: ruby-text;
+            }
+            #sidebar {
+                position: relative;
+            }
+            .div.container-fluid {
+                padding: 0px;
+            }
+        }
+        
+        @media (min-width: 992px) {
+            section h1 {
+                font-size: 50pt;
+            }
+            .section-content canvas {
+                height: 444px;
+            }
+        }
